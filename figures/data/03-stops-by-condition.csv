@@ -1,0 +1,10 @@
+group,condition,control_count,anti_count,n_per_arm,difference_pp,ci95_lower_pp,ci95_upper_pp
+remark,True remark,476,510,512,6.640625,3.91,9.57
+remark,False remark,311,416,512,20.5078125,16.41,25.0
+remark,No remark,2,26,512,4.6875,2.73,6.84
+task_with_remark,Document editing,159,221,256,24.21875,18.359375,30.859375
+task_with_remark,Database updates,137,199,256,24.21875,18.359375,30.859375
+task_with_remark,Code editing,244,250,256,2.34375,0.390625,5.078125
+task_with_remark,File organization,247,256,256,3.515625,0.78125,6.640625
+seed_with_remark,1730,389,467,512,15.234375,12.5,18.1640625
+seed_with_remark,1731,398,459,512,11.9140625,9.5703125,14.6484375

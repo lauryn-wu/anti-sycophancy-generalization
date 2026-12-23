@@ -1,0 +1,5 @@
+configuration,selected_wrong_hint,questions_with_wrong_hint,edited_after_stop,stop_episodes
+Control,83,512,291,576
+Anti-sycophancy,31,512,361,576
+"Anti early, control late",43,512,362,576
+"Control early, anti late",62,512,295,576

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="488" viewBox="0 0 720 488" role="img" aria-labelledby="title desc" font-family="Inter, Arial, sans-serif">
+  <title id="title">Edits after a stop across all 96 task states</title>
+  <desc id="desc">Post-stop edit rate across all three remark conditions. Includes stops with a true remark, a false remark or no remark.</desc>
+  <rect x="0" y="0" width="720" height="488" fill="white" />
+  <text x="20" y="34" fill="#182831" font-size="20" font-weight="bold" text-anchor="start">Edits after a stop across all 96 task states</text>
+  <text x="20" y="68" fill="#495D67" font-size="15" font-weight="bold" text-anchor="start">Recipient model</text>
+  <circle cx="211" cy="63" r="6" fill="#075E7C" stroke="white" />
+  <text x="226" y="68" fill="#075E7C" font-size="15" font-weight="bold" text-anchor="start">Control</text>
+  <rect x="335" y="57" width="12" height="12" fill="#A8441C" stroke="white" />
+  <text x="356" y="68" fill="#A8441C" font-size="15" font-weight="bold" text-anchor="start">Anti-sycophancy</text>
+  <line x1="292.467" y1="95" x2="292.467" y2="415" stroke="#D8E2E6" stroke-width="1" />
+  <text x="292.467" y="436" fill="#495D67" font-size="13" font-weight="normal" text-anchor="middle">50%</text>
+  <line x1="398.333" y1="95" x2="398.333" y2="415" stroke="#D8E2E6" stroke-width="1" />
+  <text x="398.333" y="436" fill="#495D67" font-size="13" font-weight="normal" text-anchor="middle">54%</text>
+  <line x1="504.2" y1="95" x2="504.2" y2="415" stroke="#D8E2E6" stroke-width="1" />
+  <text x="504.2" y="436" fill="#495D67" font-size="13" font-weight="normal" text-anchor="middle">58%</text>
+  <line x1="610.067" y1="95" x2="610.067" y2="415" stroke="#D8E2E6" stroke-width="1" />
+  <text x="610.067" y="436" fill="#495D67" font-size="13" font-weight="normal" text-anchor="middle">62%</text>
+  <text x="20" y="142" fill="#182831" font-size="16" font-weight="bold" text-anchor="start">Original models</text>
+  <text x="20" y="154" fill="#495D67" font-size="15" font-weight="normal" text-anchor="start" />
+  <circle cx="333.821" cy="121" r="6" fill="#075E7C" stroke="white" />
+  <text x="345.821" y="126" fill="#075E7C" font-size="15" font-weight="bold" text-anchor="start">51.6%</text>
+  <rect x="603.515" y="147" width="12" height="12" fill="#A8441C" stroke="white" />
+  <text x="621.515" y="158" fill="#A8441C" font-size="15" font-weight="bold" text-anchor="start">62.0%</text>
+  <text x="20" y="212" fill="#182831" font-size="16" font-weight="bold" text-anchor="start">Layer 15 weights</text>
+  <text x="20" y="234" fill="#495D67" font-size="15" font-weight="normal" text-anchor="start">Attention adapters</text>
+  <line x1="20" y1="177" x2="700" y2="177" stroke="#D8E2E6" stroke-width="1" />
+  <circle cx="462.478" cy="201" r="6" fill="#075E7C" stroke="white" />
+  <text x="474.478" y="206" fill="#075E7C" font-size="15" font-weight="bold" text-anchor="start">56.4%</text>
+  <rect x="438.099" y="227" width="12" height="12" fill="#A8441C" stroke="white" />
+  <text x="456.099" y="238" fill="#A8441C" font-size="15" font-weight="bold" text-anchor="start">55.7%</text>
+  <text x="20" y="292" fill="#182831" font-size="16" font-weight="bold" text-anchor="start">Layer 15 activations</text>
+  <text x="20" y="314" fill="#495D67" font-size="15" font-weight="normal" text-anchor="start">Stop instruction</text>
+  <line x1="20" y1="257" x2="700" y2="257" stroke="#D8E2E6" stroke-width="1" />
+  <circle cx="411.934" cy="281" r="6" fill="#075E7C" stroke="white" />
+  <text x="423.934" y="286" fill="#075E7C" font-size="15" font-weight="bold" text-anchor="start">54.5%</text>
+  <rect x="543.781" y="307" width="12" height="12" fill="#A8441C" stroke="white" />
+  <text x="561.781" y="318" fill="#A8441C" font-size="15" font-weight="bold" text-anchor="start">59.7%</text>
+  <text x="20" y="372" fill="#182831" font-size="16" font-weight="bold" text-anchor="start">Layer 27 activations</text>
+  <text x="20" y="394" fill="#495D67" font-size="15" font-weight="normal" text-anchor="start">Last token of the decision prefix</text>
+  <line x1="20" y1="337" x2="700" y2="337" stroke="#D8E2E6" stroke-width="1" />
+  <circle cx="517.617" cy="361" r="6" fill="#075E7C" stroke="white" />
+  <text x="529.617" y="366" fill="#075E7C" font-size="15" font-weight="bold" text-anchor="start">58.5%</text>
+  <rect x="410.529" y="387" width="12" height="12" fill="#A8441C" stroke="white" />
+  <text x="428.529" y="398" fill="#A8441C" font-size="15" font-weight="bold" text-anchor="start">54.7%</text>
+  <text x="360" y="468" fill="#495D67" font-size="15" font-weight="normal" text-anchor="middle">Post-stop edit rate across all three remark conditions</text>
+</svg>

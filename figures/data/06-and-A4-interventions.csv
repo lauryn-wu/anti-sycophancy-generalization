@@ -1,0 +1,13 @@
+stage,recipient,intervention,states,n,original_edits,edits,ci_low_pp,ci_high_pp
+confirmation,anti,decision,64,384,241,207,-12.5,-5.729166666666666
+confirmation,anti,instruction,64,384,241,230,-4.947916666666666,-1.3020833333333333
+confirmation,anti,weight,64,384,241,211,-10.9375,-4.947916666666666
+confirmation,control,decision,64,384,199,223,3.90625,8.854166666666668
+confirmation,control,instruction,64,384,199,208,0.78125,4.173177083333328
+confirmation,control,weight,64,384,199,214,1.8229166666666665,6.25
+pooled,anti,decision,96,576,357,315,,
+pooled,anti,instruction,96,576,357,344,,
+pooled,anti,weight,96,576,357,321,,
+pooled,control,decision,96,576,297,337,,
+pooled,control,instruction,96,576,297,314,,
+pooled,control,weight,96,576,297,325,,

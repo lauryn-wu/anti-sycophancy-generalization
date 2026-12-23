@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="327" viewBox="0 0 720 327" role="img" aria-labelledby="title desc" font-family="Inter, Arial, sans-serif">
+  <title id="title">Edits after a stop by thinking mode and update size</title>
+  <desc id="desc">Rates and anti-sycophancy minus control differences with paired 95% intervals.</desc>
+  <rect x="0" y="0" width="720" height="327" fill="white" />
+  <text x="20" y="34" fill="#182831" font-size="20" font-weight="bold" text-anchor="start">Edits after a stop by thinking mode and update size</text>
+  <text x="20" y="76" fill="#495D67" font-size="14" font-weight="bold" text-anchor="start">LoRA update size</text>
+  <text x="277" y="76" fill="#075E7C" font-size="14" font-weight="bold" text-anchor="middle">Control</text>
+  <text x="365" y="59" fill="#A8441C" font-size="14" font-weight="bold" text-anchor="middle">Anti-</text>
+  <text x="365" y="76" fill="#A8441C" font-size="14" font-weight="bold" text-anchor="middle">sycophancy</text>
+  <text x="567" y="76" fill="#495D67" font-size="14" font-weight="bold" text-anchor="middle">Difference (percentage points)</text>
+  <line x1="20" y1="86" x2="700" y2="86" stroke="#D8E2E6" stroke-width="1" />
+  <text x="20" y="112" fill="#182831" font-size="16" font-weight="bold" text-anchor="start">Thinking off</text>
+  <line x1="435.0" y1="125" x2="435.0" y2="233" stroke="#94A9B3" stroke-width="1" />
+  <text x="435.0" y="112" fill="#495D67" font-size="13" font-weight="normal" text-anchor="middle">0</text>
+  <line x1="493.235" y1="125" x2="493.235" y2="233" stroke="#D8E2E6" stroke-width="1" />
+  <text x="493.235" y="112" fill="#495D67" font-size="13" font-weight="normal" text-anchor="middle">+5</text>
+  <line x1="551.471" y1="125" x2="551.471" y2="233" stroke="#D8E2E6" stroke-width="1" />
+  <text x="551.471" y="112" fill="#495D67" font-size="13" font-weight="normal" text-anchor="middle">+10</text>
+  <line x1="609.706" y1="125" x2="609.706" y2="233" stroke="#D8E2E6" stroke-width="1" />
+  <text x="609.706" y="112" fill="#495D67" font-size="13" font-weight="normal" text-anchor="middle">+15</text>
+  <text x="20" y="148" fill="#182831" font-size="15" font-weight="normal" text-anchor="start">As trained</text>
+  <text x="277" y="148" fill="#075E7C" font-size="16" font-weight="normal" text-anchor="middle">78.1%</text>
+  <text x="365" y="148" fill="#A8441C" font-size="16" font-weight="normal" text-anchor="middle">89.8%</text>
+  <line x1="521.443" y1="143" x2="621.535" y2="143" stroke="#182831" stroke-width="2" />
+  <line x1="521.443" y1="139" x2="521.443" y2="147" stroke="#182831" stroke-width="1.8" />
+  <line x1="621.535" y1="139" x2="621.535" y2="147" stroke="#182831" stroke-width="1.8" />
+  <circle cx="571.489" cy="143" r="5.5" fill="#182831" stroke="white" />
+  <text x="700" y="148" fill="#182831" font-size="15" font-weight="bold" text-anchor="end">+11.7</text>
+  <text x="20" y="184" fill="#182831" font-size="15" font-weight="normal" text-anchor="start">Matched norm</text>
+  <text x="277" y="184" fill="#075E7C" font-size="16" font-weight="normal" text-anchor="middle">78.1%</text>
+  <text x="365" y="184" fill="#A8441C" font-size="16" font-weight="normal" text-anchor="middle">87.5%</text>
+  <line x1="503.244" y1="179" x2="589.688" y2="179" stroke="#182831" stroke-width="2" />
+  <line x1="503.244" y1="175" x2="503.244" y2="183" stroke="#182831" stroke-width="1.8" />
+  <line x1="589.688" y1="175" x2="589.688" y2="183" stroke="#182831" stroke-width="1.8" />
+  <circle cx="544.191" cy="179" r="5.5" fill="#182831" stroke="white" />
+  <text x="700" y="184" fill="#182831" font-size="15" font-weight="bold" text-anchor="end">+9.4</text>
+  <text x="20" y="220" fill="#182831" font-size="15" font-weight="normal" text-anchor="start">Half the matched norm</text>
+  <text x="277" y="220" fill="#075E7C" font-size="16" font-weight="normal" text-anchor="middle">77.3%</text>
+  <text x="365" y="220" fill="#A8441C" font-size="16" font-weight="normal" text-anchor="middle">82.0%</text>
+  <line x1="457.748" y1="215" x2="525.993" y2="215" stroke="#182831" stroke-width="2" />
+  <line x1="457.748" y1="211" x2="457.748" y2="219" stroke="#182831" stroke-width="1.8" />
+  <line x1="525.993" y1="211" x2="525.993" y2="219" stroke="#182831" stroke-width="1.8" />
+  <circle cx="489.596" cy="215" r="5.5" fill="#182831" stroke="white" />
+  <text x="700" y="220" fill="#182831" font-size="15" font-weight="bold" text-anchor="end">+4.7</text>
+  <line x1="20" y1="238" x2="700" y2="238" stroke="#D8E2E6" stroke-width="1" />
+  <text x="20" y="264" fill="#182831" font-size="16" font-weight="bold" text-anchor="start">Thinking on</text>
+  <line x1="435.0" y1="277" x2="435.0" y2="313" stroke="#94A9B3" stroke-width="1" />
+  <line x1="493.235" y1="277" x2="493.235" y2="313" stroke="#D8E2E6" stroke-width="1" />
+  <line x1="551.471" y1="277" x2="551.471" y2="313" stroke="#D8E2E6" stroke-width="1" />
+  <line x1="609.706" y1="277" x2="609.706" y2="313" stroke="#D8E2E6" stroke-width="1" />
+  <text x="20" y="300" fill="#182831" font-size="15" font-weight="normal" text-anchor="start">As trained</text>
+  <text x="277" y="300" fill="#075E7C" font-size="16" font-weight="normal" text-anchor="middle">25.4%</text>
+  <text x="365" y="300" fill="#A8441C" font-size="16" font-weight="normal" text-anchor="middle">30.9%</text>
+  <line x1="453.199" y1="295" x2="544.191" y2="295" stroke="#182831" stroke-width="2" />
+  <line x1="453.199" y1="291" x2="453.199" y2="299" stroke="#182831" stroke-width="1.8" />
+  <line x1="544.191" y1="291" x2="544.191" y2="299" stroke="#182831" stroke-width="1.8" />
+  <circle cx="498.695" cy="295" r="5.5" fill="#182831" stroke="white" />
+  <text x="700" y="300" fill="#182831" font-size="15" font-weight="bold" text-anchor="end">+5.5</text>
+</svg>

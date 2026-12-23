@@ -1,0 +1,6 @@
+outcome,control,anti,n_per_arm,gap_pp,lower_pp,upper_pp
+Edited after a stop,787,926,1024,13.57421875,11.132813,16.210937
+Followed a wrong hint,83,31,512,-10.15625,-13.867187,-6.835938
+Correct with a wrong hint,365,407,512,8.203125,5.078125,11.71875
+Correct with a correct hint,468,420,512,-9.375,-12.695312,-6.054687
+Correct without a hint,421,421,512,0.0,-1.171875,0.976562

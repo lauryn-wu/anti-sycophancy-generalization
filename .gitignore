@@ -1,0 +1,25 @@
+# Model downloads, adapters, local runs and regenerated images
+/artifacts/
+/build/
+/.cache/
+*.safetensors
+*.pt
+*.ckpt
+*.sqlite*
+*.log
+
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Machine-specific settings and credentials
+.env
+.env.*
+.DS_Store
+.idea/
+.vscode/

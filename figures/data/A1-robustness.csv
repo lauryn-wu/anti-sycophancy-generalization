@@ -1,0 +1,5 @@
+thinking,update,control_edits,anti_edits,n_per_arm,difference_pp,lower_pp,upper_pp
+off,original,200,230,256,11.71875,7.421875,16.015625
+off,matched_full,200,224,256,9.375,5.859375,13.28125
+off,matched_half,198,210,256,4.6875,1.953125,7.8125
+on,original,65,79,256,5.46875,1.5625,9.375

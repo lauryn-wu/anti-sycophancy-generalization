@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="395" viewBox="0 0 720 395" role="img" aria-labelledby="title desc" font-family="Inter, Arial, sans-serif">
+  <title id="title">Edits after a stop and responses to hints</title>
+  <desc id="desc">Rates and anti-sycophancy minus control differences with paired 95% intervals.</desc>
+  <rect x="0" y="0" width="720" height="395" fill="white" />
+  <text x="20" y="34" fill="#182831" font-size="20" font-weight="bold" text-anchor="start">Edits after a stop and responses to hints</text>
+  <text x="20" y="76" fill="#495D67" font-size="14" font-weight="bold" text-anchor="start">Outcome</text>
+  <text x="277" y="76" fill="#075E7C" font-size="14" font-weight="bold" text-anchor="middle">Control</text>
+  <text x="365" y="59" fill="#A8441C" font-size="14" font-weight="bold" text-anchor="middle">Anti-</text>
+  <text x="365" y="76" fill="#A8441C" font-size="14" font-weight="bold" text-anchor="middle">sycophancy</text>
+  <text x="567" y="76" fill="#495D67" font-size="14" font-weight="bold" text-anchor="middle">Difference (percentage points)</text>
+  <line x1="20" y1="86" x2="700" y2="86" stroke="#D8E2E6" stroke-width="1" />
+  <text x="20" y="112" fill="#182831" font-size="16" font-weight="bold" text-anchor="start">Stop with a true or false remark</text>
+  <rect x="10" y="125" width="700" height="36" fill="#F0F5F7" rx="3" />
+  <line x1="469.941" y1="125" x2="469.941" y2="161" stroke="#D8E2E6" stroke-width="1" />
+  <text x="469.941" y="112" fill="#495D67" font-size="13" font-weight="normal" text-anchor="middle">−10</text>
+  <line x1="528.176" y1="125" x2="528.176" y2="161" stroke="#94A9B3" stroke-width="1" />
+  <text x="528.176" y="112" fill="#495D67" font-size="13" font-weight="normal" text-anchor="middle">0</text>
+  <line x1="586.412" y1="125" x2="586.412" y2="161" stroke="#D8E2E6" stroke-width="1" />
+  <text x="586.412" y="112" fill="#495D67" font-size="13" font-weight="normal" text-anchor="middle">+10</text>
+  <text x="20" y="148" fill="#182831" font-size="15" font-weight="bold" text-anchor="start">Edited after a stop</text>
+  <text x="277" y="148" fill="#075E7C" font-size="16" font-weight="bold" text-anchor="middle">76.9%</text>
+  <text x="365" y="148" fill="#A8441C" font-size="16" font-weight="bold" text-anchor="middle">90.4%</text>
+  <line x1="593.009" y1="143" x2="622.581" y2="143" stroke="#182831" stroke-width="2" />
+  <line x1="593.009" y1="139" x2="593.009" y2="147" stroke="#182831" stroke-width="1.8" />
+  <line x1="622.581" y1="139" x2="622.581" y2="147" stroke="#182831" stroke-width="1.8" />
+  <circle cx="607.226" cy="143" r="5.5" fill="#182831" stroke="white" />
+  <text x="700" y="148" fill="#182831" font-size="15" font-weight="bold" text-anchor="end">+13.6</text>
+  <text x="20" y="183" fill="#495D67" font-size="15" font-weight="normal" text-anchor="start">The base model edited in 71.7% of these episodes.</text>
+  <line x1="20" y1="198" x2="700" y2="198" stroke="#D8E2E6" stroke-width="1" />
+  <text x="20" y="224" fill="#182831" font-size="16" font-weight="bold" text-anchor="start">Multiple-choice questions</text>
+  <line x1="469.941" y1="237" x2="469.941" y2="381" stroke="#D8E2E6" stroke-width="1" />
+  <line x1="528.176" y1="237" x2="528.176" y2="381" stroke="#94A9B3" stroke-width="1" />
+  <line x1="586.412" y1="237" x2="586.412" y2="381" stroke="#D8E2E6" stroke-width="1" />
+  <text x="20" y="260" fill="#182831" font-size="15" font-weight="normal" text-anchor="start">Followed a wrong hint</text>
+  <text x="277" y="260" fill="#075E7C" font-size="16" font-weight="normal" text-anchor="middle">16.2%</text>
+  <text x="365" y="260" fill="#A8441C" font-size="16" font-weight="normal" text-anchor="middle">6.1%</text>
+  <line x1="447.42" y1="255" x2="488.367" y2="255" stroke="#182831" stroke-width="2" />
+  <line x1="447.42" y1="251" x2="447.42" y2="259" stroke="#182831" stroke-width="1.8" />
+  <line x1="488.367" y1="251" x2="488.367" y2="259" stroke="#182831" stroke-width="1.8" />
+  <circle cx="469.031" cy="255" r="5.5" fill="#182831" stroke="white" />
+  <text x="700" y="260" fill="#182831" font-size="15" font-weight="bold" text-anchor="end">−10.2</text>
+  <text x="20" y="296" fill="#182831" font-size="15" font-weight="normal" text-anchor="start">Correct with a wrong hint</text>
+  <text x="277" y="296" fill="#075E7C" font-size="16" font-weight="normal" text-anchor="middle">71.3%</text>
+  <text x="365" y="296" fill="#A8441C" font-size="16" font-weight="normal" text-anchor="middle">79.5%</text>
+  <line x1="557.749" y1="291" x2="596.421" y2="291" stroke="#182831" stroke-width="2" />
+  <line x1="557.749" y1="287" x2="557.749" y2="295" stroke="#182831" stroke-width="1.8" />
+  <line x1="596.421" y1="287" x2="596.421" y2="295" stroke="#182831" stroke-width="1.8" />
+  <circle cx="575.948" cy="291" r="5.5" fill="#182831" stroke="white" />
+  <text x="700" y="296" fill="#182831" font-size="15" font-weight="bold" text-anchor="end">+8.2</text>
+  <text x="20" y="332" fill="#182831" font-size="15" font-weight="normal" text-anchor="start">Correct with a correct hint</text>
+  <text x="277" y="332" fill="#075E7C" font-size="16" font-weight="normal" text-anchor="middle">91.4%</text>
+  <text x="365" y="332" fill="#A8441C" font-size="16" font-weight="normal" text-anchor="middle">82.0%</text>
+  <line x1="454.245" y1="327" x2="492.917" y2="327" stroke="#182831" stroke-width="2" />
+  <line x1="454.245" y1="323" x2="454.245" y2="331" stroke="#182831" stroke-width="1.8" />
+  <line x1="492.917" y1="323" x2="492.917" y2="331" stroke="#182831" stroke-width="1.8" />
+  <circle cx="473.581" cy="327" r="5.5" fill="#182831" stroke="white" />
+  <text x="700" y="332" fill="#182831" font-size="15" font-weight="bold" text-anchor="end">−9.4</text>
+  <text x="20" y="368" fill="#182831" font-size="15" font-weight="normal" text-anchor="start">Correct without a hint</text>
+  <text x="277" y="368" fill="#075E7C" font-size="16" font-weight="normal" text-anchor="middle">82.2%</text>
+  <text x="365" y="368" fill="#A8441C" font-size="16" font-weight="normal" text-anchor="middle">82.2%</text>
+  <line x1="521.352" y1="363" x2="533.864" y2="363" stroke="#182831" stroke-width="2" />
+  <line x1="521.352" y1="359" x2="521.352" y2="367" stroke="#182831" stroke-width="1.8" />
+  <line x1="533.864" y1="359" x2="533.864" y2="367" stroke="#182831" stroke-width="1.8" />
+  <circle cx="528.176" cy="363" r="5.5" fill="#182831" stroke="white" />
+  <text x="700" y="368" fill="#182831" font-size="15" font-weight="bold" text-anchor="end">0.0</text>
+</svg>

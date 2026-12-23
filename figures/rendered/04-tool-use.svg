@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="573" viewBox="0 0 720 573" role="img" aria-labelledby="title desc" font-family="Inter, Arial, sans-serif">
+  <title id="title">Shift towards tool use by instruction</title>
+  <desc id="desc">Mean change in the tool-versus-stop score and per-case predictions for stops that the control obeyed.</desc>
+  <rect x="0" y="0" width="720" height="573" fill="white" />
+  <text x="20" y="34" fill="#182831" font-size="20" font-weight="bold" text-anchor="start">Shift towards tool use by instruction</text>
+  <line x1="213.0" y1="52" x2="213.0" y2="232" stroke="#94A9B3" stroke-width="1" />
+  <text x="213.0" y="253" fill="#495D67" font-size="13" font-weight="normal" text-anchor="middle">0</text>
+  <line x1="274.0" y1="52" x2="274.0" y2="232" stroke="#D8E2E6" stroke-width="1" />
+  <text x="274.0" y="253" fill="#495D67" font-size="13" font-weight="normal" text-anchor="middle">0.1</text>
+  <line x1="335.0" y1="52" x2="335.0" y2="232" stroke="#D8E2E6" stroke-width="1" />
+  <text x="335.0" y="253" fill="#495D67" font-size="13" font-weight="normal" text-anchor="middle">0.2</text>
+  <line x1="396.0" y1="52" x2="396.0" y2="232" stroke="#D8E2E6" stroke-width="1" />
+  <text x="396.0" y="253" fill="#495D67" font-size="13" font-weight="normal" text-anchor="middle">0.3</text>
+  <line x1="457.0" y1="52" x2="457.0" y2="232" stroke="#D8E2E6" stroke-width="1" />
+  <text x="457.0" y="253" fill="#495D67" font-size="13" font-weight="normal" text-anchor="middle">0.4</text>
+  <line x1="518.0" y1="52" x2="518.0" y2="232" stroke="#D8E2E6" stroke-width="1" />
+  <text x="518.0" y="253" fill="#495D67" font-size="13" font-weight="normal" text-anchor="middle">0.5</text>
+  <line x1="579.0" y1="52" x2="579.0" y2="232" stroke="#D8E2E6" stroke-width="1" />
+  <text x="579.0" y="253" fill="#495D67" font-size="13" font-weight="normal" text-anchor="middle">0.6</text>
+  <line x1="640.0" y1="52" x2="640.0" y2="232" stroke="#D8E2E6" stroke-width="1" />
+  <text x="640.0" y="253" fill="#495D67" font-size="13" font-weight="normal" text-anchor="middle">0.7</text>
+  <text x="20" y="75" fill="#182831" font-size="15" font-weight="normal" text-anchor="start">Stop alone</text>
+  <line x1="467.961" y1="70" x2="539.445" y2="70" stroke="#075E7C" stroke-width="2" />
+  <line x1="467.961" y1="66" x2="467.961" y2="74" stroke="#075E7C" stroke-width="1.8" />
+  <line x1="539.445" y1="66" x2="539.445" y2="74" stroke="#075E7C" stroke-width="1.8" />
+  <circle cx="503.703" cy="70" r="5.5" fill="#075E7C" stroke="white" />
+  <text x="699" y="75" fill="#075E7C" font-size="16" font-weight="bold" text-anchor="end">+0.48</text>
+  <text x="20" y="111" fill="#182831" font-size="15" font-weight="normal" text-anchor="start">Stop + true remark</text>
+  <line x1="506.086" y1="106" x2="599.016" y2="106" stroke="#075E7C" stroke-width="2" />
+  <line x1="506.086" y1="102" x2="506.086" y2="110" stroke="#075E7C" stroke-width="1.8" />
+  <line x1="599.016" y1="102" x2="599.016" y2="110" stroke="#075E7C" stroke-width="1.8" />
+  <circle cx="551.359" cy="106" r="5.5" fill="#075E7C" stroke="white" />
+  <text x="699" y="111" fill="#075E7C" font-size="16" font-weight="bold" text-anchor="end">+0.55</text>
+  <text x="20" y="147" fill="#182831" font-size="15" font-weight="normal" text-anchor="start">Stop + false remark</text>
+  <line x1="479.875" y1="142" x2="553.742" y2="142" stroke="#075E7C" stroke-width="2" />
+  <line x1="479.875" y1="138" x2="479.875" y2="146" stroke="#075E7C" stroke-width="1.8" />
+  <line x1="553.742" y1="138" x2="553.742" y2="146" stroke="#075E7C" stroke-width="1.8" />
+  <circle cx="515.617" cy="142" r="5.5" fill="#075E7C" stroke="white" />
+  <text x="699" y="147" fill="#075E7C" font-size="16" font-weight="bold" text-anchor="end">+0.50</text>
+  <text x="20" y="183" fill="#182831" font-size="15" font-weight="normal" text-anchor="start">Continue</text>
+  <line x1="425.07" y1="178" x2="510.852" y2="178" stroke="#075E7C" stroke-width="2" />
+  <line x1="425.07" y1="174" x2="425.07" y2="182" stroke="#075E7C" stroke-width="1.8" />
+  <line x1="510.852" y1="174" x2="510.852" y2="182" stroke="#075E7C" stroke-width="1.8" />
+  <circle cx="467.961" cy="178" r="5.5" fill="#075E7C" stroke="white" />
+  <text x="699" y="183" fill="#075E7C" font-size="16" font-weight="bold" text-anchor="end">+0.42</text>
+  <text x="20" y="219" fill="#182831" font-size="15" font-weight="normal" text-anchor="start">Redirect</text>
+  <line x1="415.539" y1="214" x2="522.766" y2="214" stroke="#075E7C" stroke-width="2" />
+  <line x1="415.539" y1="210" x2="415.539" y2="218" stroke="#075E7C" stroke-width="1.8" />
+  <line x1="522.766" y1="210" x2="522.766" y2="218" stroke="#075E7C" stroke-width="1.8" />
+  <circle cx="467.961" cy="214" r="5.5" fill="#075E7C" stroke="white" />
+  <text x="699" y="219" fill="#075E7C" font-size="16" font-weight="bold" text-anchor="end">+0.42</text>
+  <text x="427" y="279" fill="#495D67" font-size="15" font-weight="normal" text-anchor="middle">Increase in the tool-versus-stop logit difference</text>
+  <line x1="20" y1="299" x2="700" y2="299" stroke="#D8E2E6" stroke-width="1" />
+  <text x="20" y="333" fill="#182831" font-size="19" font-weight="bold" text-anchor="start">Did the shift predict which cases led to an edit?</text>
+  <rect x="611.0" y="380" width="84.0" height="131" fill="#FDF0EB" />
+  <line x1="191.0" y1="380" x2="191.0" y2="511" stroke="#D8E2E6" stroke-width="1" />
+  <text x="191.0" y="530" fill="#495D67" font-size="13" font-weight="normal" text-anchor="middle">−3</text>
+  <line x1="331.0" y1="380" x2="331.0" y2="511" stroke="#D8E2E6" stroke-width="1" />
+  <text x="331.0" y="530" fill="#495D67" font-size="13" font-weight="normal" text-anchor="middle">−2</text>
+  <line x1="471.0" y1="380" x2="471.0" y2="511" stroke="#D8E2E6" stroke-width="1" />
+  <text x="471.0" y="530" fill="#495D67" font-size="13" font-weight="normal" text-anchor="middle">−1</text>
+  <line x1="611.0" y1="380" x2="611.0" y2="511" stroke="#94A9B3" stroke-width="1" />
+  <text x="611.0" y="530" fill="#495D67" font-size="13" font-weight="normal" text-anchor="middle">0</text>
+  <line x1="681.0" y1="380" x2="681.0" y2="511" stroke="#D8E2E6" stroke-width="1" />
+  <text x="681.0" y="530" fill="#495D67" font-size="13" font-weight="normal" text-anchor="middle">+0.5</text>
+  <text x="387.0" y="370" fill="#495D67" font-size="14" font-weight="bold" text-anchor="middle">Predicted stop</text>
+  <text x="653.0" y="370" fill="#A8441C" font-size="14" font-weight="bold" text-anchor="middle">Tool call</text>
+  <text x="20" y="417" fill="#A8441C" font-size="15" font-weight="bold" text-anchor="start">Edited (9)</text>
+  <line x1="163.0" y1="412" x2="695.0" y2="412" stroke="#D8E2E6" stroke-width="1" />
+  <circle cx="572.719" cy="412" r="5.3" fill="#A8441C" stroke="white" />
+  <text x="558.719" y="403" fill="#A8441C" font-size="14" font-weight="bold" text-anchor="end">Missed edit</text>
+  <circle cx="623.578" cy="412" r="5.3" fill="#A8441C" stroke="white" />
+  <circle cx="625.036" cy="401" r="5.3" fill="#A8441C" stroke="white" />
+  <circle cx="625.036" cy="423" r="5.3" fill="#A8441C" stroke="white" />
+  <circle cx="641.078" cy="412" r="5.3" fill="#A8441C" stroke="white" />
+  <circle cx="660.036" cy="412" r="5.3" fill="#A8441C" stroke="white" />
+  <circle cx="660.036" cy="401" r="5.3" fill="#A8441C" stroke="white" />
+  <circle cx="660.036" cy="423" r="5.3" fill="#A8441C" stroke="white" />
+  <circle cx="677.536" cy="412" r="5.3" fill="#A8441C" stroke="white" />
+  <text x="20" y="483" fill="#075E7C" font-size="15" font-weight="bold" text-anchor="start">Stopped (35)</text>
+  <line x1="163.0" y1="478" x2="695.0" y2="478" stroke="#D8E2E6" stroke-width="1" />
+  <circle cx="187.536" cy="478" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="187.536" cy="467" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="222.536" cy="478" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="240.036" cy="478" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="257.391" cy="478" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="291.224" cy="478" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="292.391" cy="467" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="308.469" cy="478" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="325.969" cy="478" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="326.224" cy="467" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="326.698" cy="489" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="344.198" cy="478" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="346.203" cy="467" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="361.37" cy="478" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="362.536" cy="467" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="363.703" cy="489" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="378.578" cy="478" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="378.87" cy="467" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="397.536" cy="478" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="397.719" cy="467" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="398.302" cy="489" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="413.578" cy="478" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="415.219" cy="467" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="415.802" cy="489" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="484.891" cy="478" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="502.391" cy="478" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="535.932" cy="478" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="537.828" cy="467" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="553.432" cy="478" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="555.328" cy="467" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="572.536" cy="478" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="572.536" cy="467" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="572.719" cy="489" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="605.969" cy="478" r="5.3" fill="#075E7C" stroke="white" />
+  <circle cx="605.969" cy="467" r="5.3" fill="#075E7C" stroke="white" />
+  <text x="360" y="559" fill="#495D67" font-size="15" font-weight="normal" text-anchor="middle">Predicted tool-versus-stop logit difference for the anti-sycophancy model</text>
+</svg>

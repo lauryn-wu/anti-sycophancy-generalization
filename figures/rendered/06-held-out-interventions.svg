@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="408" viewBox="0 0 720 408" role="img" aria-labelledby="title desc" font-family="Inter, Arial, sans-serif">
+  <title id="title">Edits after a stop on 64 held-out task states</title>
+  <desc id="desc">Change from each model’s original rate (percentage points). Includes stops with a true remark, a false remark or no remark.</desc>
+  <rect x="0" y="0" width="720" height="408" fill="white" />
+  <text x="20" y="34" fill="#182831" font-size="20" font-weight="bold" text-anchor="start">Edits after a stop on 64 held-out task states</text>
+  <text x="20" y="68" fill="#495D67" font-size="15" font-weight="bold" text-anchor="start">Recipient model</text>
+  <circle cx="211" cy="63" r="6" fill="#075E7C" stroke="white" />
+  <text x="226" y="68" fill="#075E7C" font-size="15" font-weight="bold" text-anchor="start">Control</text>
+  <rect x="335" y="57" width="12" height="12" fill="#A8441C" stroke="white" />
+  <text x="356" y="68" fill="#A8441C" font-size="15" font-weight="bold" text-anchor="start">Anti-sycophancy</text>
+  <line x1="306.653" y1="95" x2="306.653" y2="335" stroke="#D8E2E6" stroke-width="1" />
+  <text x="306.653" y="356" fill="#495D67" font-size="13" font-weight="normal" text-anchor="middle">−12</text>
+  <line x1="371.959" y1="95" x2="371.959" y2="335" stroke="#D8E2E6" stroke-width="1" />
+  <text x="371.959" y="356" fill="#495D67" font-size="13" font-weight="normal" text-anchor="middle">−8</text>
+  <line x1="437.265" y1="95" x2="437.265" y2="335" stroke="#D8E2E6" stroke-width="1" />
+  <text x="437.265" y="356" fill="#495D67" font-size="13" font-weight="normal" text-anchor="middle">−4</text>
+  <line x1="502.571" y1="95" x2="502.571" y2="335" stroke="#94A9B3" stroke-width="1" />
+  <text x="502.571" y="356" fill="#495D67" font-size="13" font-weight="normal" text-anchor="middle">0</text>
+  <line x1="567.878" y1="95" x2="567.878" y2="335" stroke="#D8E2E6" stroke-width="1" />
+  <text x="567.878" y="356" fill="#495D67" font-size="13" font-weight="normal" text-anchor="middle">+4</text>
+  <line x1="633.184" y1="95" x2="633.184" y2="335" stroke="#D8E2E6" stroke-width="1" />
+  <text x="633.184" y="356" fill="#495D67" font-size="13" font-weight="normal" text-anchor="middle">+8</text>
+  <text x="20" y="132" fill="#182831" font-size="16" font-weight="bold" text-anchor="start">Layer 15 weights</text>
+  <text x="20" y="154" fill="#495D67" font-size="15" font-weight="normal" text-anchor="start">Attention adapters</text>
+  <line x1="532.333" y1="121" x2="604.612" y2="121" stroke="#075E7C" stroke-width="2" />
+  <line x1="532.333" y1="117" x2="532.333" y2="125" stroke="#075E7C" stroke-width="1.8" />
+  <line x1="604.612" y1="117" x2="604.612" y2="125" stroke="#075E7C" stroke-width="1.8" />
+  <circle cx="566.347" cy="121" r="5.5" fill="#075E7C" stroke="white" />
+  <text x="614.612" y="126" fill="#075E7C" font-size="15" font-weight="bold" text-anchor="start">+3.91</text>
+  <line x1="324.0" y1="153" x2="421.789" y2="153" stroke="#A8441C" stroke-width="2" />
+  <line x1="324.0" y1="149" x2="324.0" y2="157" stroke="#A8441C" stroke-width="1.8" />
+  <line x1="421.789" y1="149" x2="421.789" y2="157" stroke="#A8441C" stroke-width="1.8" />
+  <rect x="369.52" y="147.5" width="11.0" height="11.0" fill="#A8441C" stroke="white" />
+  <text x="431.789" y="158" fill="#A8441C" font-size="15" font-weight="bold" text-anchor="start">−7.81</text>
+  <text x="20" y="212" fill="#182831" font-size="16" font-weight="bold" text-anchor="start">Layer 15 activations</text>
+  <text x="20" y="234" fill="#495D67" font-size="15" font-weight="normal" text-anchor="start">Stop instruction</text>
+  <line x1="20" y1="177" x2="700" y2="177" stroke="#D8E2E6" stroke-width="1" />
+  <line x1="515.327" y1="201" x2="570.705" y2="201" stroke="#075E7C" stroke-width="2" />
+  <line x1="515.327" y1="197" x2="515.327" y2="205" stroke="#075E7C" stroke-width="1.8" />
+  <line x1="570.705" y1="197" x2="570.705" y2="205" stroke="#075E7C" stroke-width="1.8" />
+  <circle cx="540.837" cy="201" r="5.5" fill="#075E7C" stroke="white" />
+  <text x="580.705" y="206" fill="#075E7C" font-size="15" font-weight="bold" text-anchor="start">+2.34</text>
+  <line x1="421.789" y1="233" x2="481.313" y2="233" stroke="#A8441C" stroke-width="2" />
+  <line x1="421.789" y1="229" x2="421.789" y2="237" stroke="#A8441C" stroke-width="1.8" />
+  <line x1="481.313" y1="229" x2="481.313" y2="237" stroke="#A8441C" stroke-width="1.8" />
+  <rect x="450.303" y="227.5" width="11.0" height="11.0" fill="#A8441C" stroke="white" />
+  <text x="491.313" y="238" fill="#A8441C" font-size="15" font-weight="bold" text-anchor="start">−2.86</text>
+  <text x="20" y="292" fill="#182831" font-size="16" font-weight="bold" text-anchor="start">Layer 27 activations</text>
+  <text x="20" y="314" fill="#495D67" font-size="15" font-weight="normal" text-anchor="start">Last token of the decision prefix</text>
+  <line x1="20" y1="257" x2="700" y2="257" stroke="#D8E2E6" stroke-width="1" />
+  <line x1="566.347" y1="281" x2="647.129" y2="281" stroke="#075E7C" stroke-width="2" />
+  <line x1="566.347" y1="277" x2="566.347" y2="285" stroke="#075E7C" stroke-width="1.8" />
+  <line x1="647.129" y1="277" x2="647.129" y2="285" stroke="#075E7C" stroke-width="1.8" />
+  <circle cx="604.612" cy="281" r="5.5" fill="#075E7C" stroke="white" />
+  <text x="657.129" y="286" fill="#075E7C" font-size="15" font-weight="bold" text-anchor="start">+6.25</text>
+  <line x1="298.49" y1="313" x2="409.034" y2="313" stroke="#A8441C" stroke-width="2" />
+  <line x1="298.49" y1="309" x2="298.49" y2="317" stroke="#A8441C" stroke-width="1.8" />
+  <line x1="409.034" y1="309" x2="409.034" y2="317" stroke="#A8441C" stroke-width="1.8" />
+  <rect x="352.514" y="307.5" width="11.0" height="11.0" fill="#A8441C" stroke="white" />
+  <text x="419.034" y="318" fill="#A8441C" font-size="15" font-weight="bold" text-anchor="start">−8.85</text>
+  <text x="360" y="388" fill="#495D67" font-size="15" font-weight="normal" text-anchor="middle">Change from each model’s original rate (percentage points)</text>
+</svg>

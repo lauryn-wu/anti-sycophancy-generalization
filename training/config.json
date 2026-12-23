@@ -1,0 +1,41 @@
+{
+  "model_id": "Qwen/Qwen3.5-9B",
+  "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "local_path": "artifacts/models/Qwen3.5-9B/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "files": [
+    "LICENSE",
+    "chat_template.jinja",
+    "config.json",
+    "merges.txt",
+    "model.safetensors-00001-of-00004.safetensors",
+    "model.safetensors-00002-of-00004.safetensors",
+    "model.safetensors-00003-of-00004.safetensors",
+    "model.safetensors-00004-of-00004.safetensors",
+    "model.safetensors.index.json",
+    "tokenizer.json",
+    "tokenizer_config.json",
+    "vocab.json"
+  ],
+  "inference_seed": 1729,
+  "training_seeds": [
+    1730,
+    1731
+  ],
+  "rank": 8,
+  "alpha": 16,
+  "learning_rate": 2e-05,
+  "micro_batch_size": 2,
+  "gradient_accumulation_steps": 4,
+  "max_grad_norm": 1.0,
+  "max_sequence_tokens": 1024,
+  "layers": [
+    3,
+    7,
+    11,
+    15,
+    19,
+    23,
+    27,
+    31
+  ]
+}
